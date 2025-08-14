@@ -1,0 +1,14 @@
+{
+  "name": "goldglam",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "concurrently \"npm --prefix client start\" \"npm --prefix server run dev\"",
+    "client:install": "npm --prefix client install",
+    "server:install": "npm --prefix server install",
+    "install": "npm run client:install && npm run server:install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
